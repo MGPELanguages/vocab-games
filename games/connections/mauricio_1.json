@@ -1,0 +1,53 @@
+{
+  "type": "connections",
+  "title": "Travel and work connections",
+  "description": "Sort 16 travel and work words into four groups.",
+  "student": "Mauricio",
+  "level": "A2",
+  "topic": "Travel and work",
+  "difficulty": "Medium",
+  "content": {
+    "groups": [
+      {
+        "name": "At the airport",
+        "explanation": "Words you use when you fly.",
+        "words": [
+          "flight",
+          "boarding pass",
+          "luggage",
+          "gate"
+        ]
+      },
+      {
+        "name": "Documents and bookings",
+        "explanation": "Papers and plans you need for a trip.",
+        "words": [
+          "passport",
+          "reservation",
+          "ticket",
+          "check-in"
+        ]
+      },
+      {
+        "name": "Work planning",
+        "explanation": "Words about organizing work and time.",
+        "words": [
+          "meeting",
+          "schedule",
+          "deadline",
+          "agenda"
+        ]
+      },
+      {
+        "name": "People at work",
+        "explanation": "People you talk to at work.",
+        "words": [
+          "colleague",
+          "client",
+          "manager",
+          "customer"
+        ]
+      }
+    ]
+  }
+}
