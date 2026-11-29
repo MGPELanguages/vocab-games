@@ -1,0 +1,83 @@
+{
+  "type": "matching",
+  "title": "Travel and work: English and Spanish",
+  "description": "Match each English word or phrase with its Spanish translation.",
+  "student": "Mauricio",
+  "level": "A2",
+  "topic": "Travel and work",
+  "difficulty": "Medium",
+  "content": {
+    "mode": "translation",
+    "pairsToShow": 8,
+    "pairs": [
+      {
+        "term": "flight",
+        "translation": "vuelo"
+      },
+      {
+        "term": "passport",
+        "translation": "pasaporte"
+      },
+      {
+        "term": "boarding pass",
+        "translation": "tarjeta de embarque"
+      },
+      {
+        "term": "luggage",
+        "translation": "equipaje"
+      },
+      {
+        "term": "reservation",
+        "translation": "reserva"
+      },
+      {
+        "term": "check-in",
+        "translation": "registro de entrada"
+      },
+      {
+        "term": "meeting",
+        "translation": "reunión"
+      },
+      {
+        "term": "schedule",
+        "translation": "cronograma"
+      },
+      {
+        "term": "deadline",
+        "translation": "fecha límite"
+      },
+      {
+        "term": "colleague",
+        "translation": "colega"
+      },
+      {
+        "term": "client",
+        "translation": "cliente"
+      },
+      {
+        "term": "Could you repeat that, please?",
+        "translation": "¿Podrías repetir, por favor?"
+      },
+      {
+        "term": "Could you speak more slowly?",
+        "translation": "¿Podrías hablar más despacio?"
+      },
+      {
+        "term": "I'm sorry, I don't understand.",
+        "translation": "Perdón, no entiendo."
+      },
+      {
+        "term": "What does … mean?",
+        "translation": "¿Qué significa …?"
+      },
+      {
+        "term": "How do you say … in English?",
+        "translation": "¿Cómo se dice … en inglés?"
+      },
+      {
+        "term": "Let me think…",
+        "translation": "Dejame pensar…"
+      }
+    ]
+  }
+}
