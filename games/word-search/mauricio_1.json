@@ -1,0 +1,30 @@
+{
+  "type": "word-search",
+  "title": "Travel and work word search",
+  "description": "Find the words from the diagnostic class in the grid.",
+  "student": "Mauricio",
+  "level": "A2",
+  "topic": "Travel and work",
+  "difficulty": "Medium",
+  "content": {
+    "size": "large",
+    "directions": {
+      "horizontal": true,
+      "vertical": true,
+      "diagonal": true,
+      "backwards": false
+    },
+    "words": [
+      "flight",
+      "passport",
+      "luggage",
+      "reservation",
+      "meeting",
+      "schedule",
+      "deadline",
+      "colleague",
+      "client",
+      "boarding"
+    ]
+  }
+}
