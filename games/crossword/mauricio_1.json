@@ -1,0 +1,50 @@
+{
+  "type": "crossword",
+  "title": "Travel and work crossword",
+  "description": "Use the clues to find the words.",
+  "student": "Mauricio",
+  "level": "A2",
+  "topic": "Travel and work",
+  "difficulty": "Medium",
+  "content": {
+    "allowReveal": true,
+    "entries": [
+      {
+        "word": "flight",
+        "clue": "A trip by plane."
+      },
+      {
+        "word": "passport",
+        "clue": "An official document you need to travel to another country."
+      },
+      {
+        "word": "luggage",
+        "clue": "The bags and suitcases you take on a trip."
+      },
+      {
+        "word": "reservation",
+        "clue": "A booking, for example at a hotel or a restaurant."
+      },
+      {
+        "word": "meeting",
+        "clue": "A planned conversation between people at work."
+      },
+      {
+        "word": "schedule",
+        "clue": "A plan with days and times for activities."
+      },
+      {
+        "word": "deadline",
+        "clue": "The last day or time to finish a task."
+      },
+      {
+        "word": "colleague",
+        "clue": "A person you work with."
+      },
+      {
+        "word": "client",
+        "clue": "A person who pays a company for a service."
+      }
+    ]
+  }
+}
