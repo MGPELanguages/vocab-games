@@ -1,0 +1,82 @@
+{
+  "type": "fill-blanks",
+  "title": "Complete the travel and work sentences",
+  "description": "Write the missing word.",
+  "student": "Mauricio",
+  "level": "A2",
+  "topic": "Travel and work",
+  "difficulty": "Medium",
+  "content": {
+    "items": [
+      {
+        "sentence": "I'm ___ for work next month.",
+        "answer": "traveling",
+        "alternatives": [
+          "travelling"
+        ],
+        "hint": "going on a trip"
+      },
+      {
+        "sentence": "Could you tell me where the meeting ___ is?",
+        "answer": "room",
+        "hint": "a place with a table for a meeting"
+      },
+      {
+        "sentence": "I have a ___ under the name Novoa.",
+        "answer": "reservation",
+        "hint": "a booking, for example at a hotel"
+      },
+      {
+        "sentence": "The ___ leaves at seven thirty.",
+        "answer": "flight",
+        "hint": "a trip by plane"
+      },
+      {
+        "sentence": "Thank you for your help. I really ___ it.",
+        "answer": "appreciate",
+        "hint": "to be grateful"
+      },
+      {
+        "sentence": "___ you repeat that, please?",
+        "answer": "Could",
+        "alternatives": [
+          "Can"
+        ],
+        "hint": "a polite question word"
+      },
+      {
+        "sentence": "I'm sorry, I don't ___.",
+        "answer": "understand",
+        "hint": "when you don't get the meaning"
+      },
+      {
+        "sentence": "What does \"deadline\" ___?",
+        "answer": "mean",
+        "hint": "to have a meaning"
+      },
+      {
+        "sentence": "Please show your ___ and your boarding pass.",
+        "answer": "passport",
+        "hint": "an official travel document"
+      },
+      {
+        "sentence": "I have two pieces of ___.",
+        "answer": "luggage",
+        "alternatives": [
+          "baggage"
+        ],
+        "hint": "bags for a trip"
+      },
+      {
+        "sentence": "I have a ___ with my colleagues at ten.",
+        "answer": "meeting",
+        "hint": "a work conversation with a group"
+      },
+      {
+        "sentence": "How do you ___ \"equipaje\" in English?",
+        "answer": "say",
+        "hint": "to speak words"
+      }
+    ]
+  }
+}
