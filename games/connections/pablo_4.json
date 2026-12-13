@@ -1,0 +1,53 @@
+{
+  "type": "connections",
+  "title": "Octopus brain connections",
+  "description": "Sort 16 words from week 11 into four groups.",
+  "student": "Pablo",
+  "level": "B1",
+  "topic": "Octopus brain",
+  "difficulty": "Medium",
+  "content": {
+    "groups": [
+      {
+        "name": "Brain and body",
+        "explanation": "Parts and systems of the body that send signals.",
+        "words": [
+          "brain",
+          "neuron",
+          "nervous system",
+          "sucker"
+        ]
+      },
+      {
+        "name": "The mind",
+        "explanation": "Words about thinking and being aware.",
+        "words": [
+          "intelligence",
+          "consciousness",
+          "puzzle",
+          "process"
+        ]
+      },
+      {
+        "name": "Animal groups and history",
+        "explanation": "Words about types of animals and how they change over time.",
+        "words": [
+          "invertebrate",
+          "cephalopod",
+          "ancestor",
+          "evolve"
+        ]
+      },
+      {
+        "name": "Survival skills",
+        "explanation": "Things an animal uses or does to survive and get food.",
+        "words": [
+          "camouflage",
+          "adapt",
+          "grab",
+          "tool"
+        ]
+      }
+    ]
+  }
+}
