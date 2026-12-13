@@ -1,0 +1,87 @@
+{
+  "type": "matching",
+  "title": "Octopus brain: English and Spanish",
+  "description": "Match each English word with its Spanish translation.",
+  "student": "Pablo",
+  "level": "B1",
+  "topic": "Octopus brain",
+  "difficulty": "Medium",
+  "content": {
+    "mode": "translation",
+    "pairsToShow": 8,
+    "pairs": [
+      {
+        "term": "brain",
+        "translation": "cerebro"
+      },
+      {
+        "term": "neuron",
+        "translation": "neurona"
+      },
+      {
+        "term": "nervous system",
+        "translation": "sistema nervioso"
+      },
+      {
+        "term": "intelligence",
+        "translation": "inteligencia"
+      },
+      {
+        "term": "puzzle",
+        "translation": "rompecabezas / acertijo"
+      },
+      {
+        "term": "tool",
+        "translation": "herramienta"
+      },
+      {
+        "term": "camouflage",
+        "translation": "camuflaje"
+      },
+      {
+        "term": "invertebrate",
+        "translation": "invertebrado"
+      },
+      {
+        "term": "cephalopod",
+        "translation": "cefalópodo"
+      },
+      {
+        "term": "sucker",
+        "translation": "ventosa"
+      },
+      {
+        "term": "to grab",
+        "translation": "agarrar"
+      },
+      {
+        "term": "flexible",
+        "translation": "flexible"
+      },
+      {
+        "term": "to process",
+        "translation": "procesar"
+      },
+      {
+        "term": "behavior",
+        "translation": "comportamiento / conducta"
+      },
+      {
+        "term": "to adapt",
+        "translation": "adaptarse"
+      },
+      {
+        "term": "to evolve",
+        "translation": "evolucionar"
+      },
+      {
+        "term": "ancestor",
+        "translation": "ancestro"
+      },
+      {
+        "term": "consciousness",
+        "translation": "conciencia"
+      }
+    ]
+  }
+}
