@@ -1,0 +1,62 @@
+{
+  "type": "crossword",
+  "title": "Octopus brain crossword",
+  "description": "Use the clues to find the words from week 11.",
+  "student": "Pablo",
+  "level": "B1",
+  "topic": "Octopus brain",
+  "difficulty": "Medium",
+  "content": {
+    "allowReveal": true,
+    "entries": [
+      {
+        "word": "brain",
+        "clue": "The organ in the head that controls thoughts and the body."
+      },
+      {
+        "word": "neuron",
+        "clue": "A cell in the brain that sends and receives signals."
+      },
+      {
+        "word": "puzzle",
+        "clue": "A problem or game that you solve using your mind."
+      },
+      {
+        "word": "tool",
+        "clue": "An object that you use to do a job."
+      },
+      {
+        "word": "cephalopod",
+        "clue": "A sea animal with arms and no bones, like an octopus or a squid."
+      },
+      {
+        "word": "process",
+        "clue": "To work with information in order to understand it."
+      },
+      {
+        "word": "consciousness",
+        "clue": "The state of being aware of yourself and of what happens around you."
+      },
+      {
+        "word": "adapt",
+        "clue": "To change to fit a new situation."
+      },
+      {
+        "word": "grab",
+        "clue": "To take something quickly and hold it firmly."
+      },
+      {
+        "word": "flexible",
+        "clue": "Able to bend or change easily."
+      },
+      {
+        "word": "evolve",
+        "clue": "To change gradually over many generations."
+      },
+      {
+        "word": "behavior",
+        "clue": "The way a person or an animal acts."
+      }
+    ]
+  }
+}
